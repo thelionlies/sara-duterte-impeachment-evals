@@ -1,0 +1,13 @@
+[project]
+name = "ai-safety-diliman-sigla"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "docent-python>=0.1.64a0",
+    "inspect-ai",
+    "openai",
+    "pandas",
+    "python-dotenv",
+]
